@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Priority Notification Inbox</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>📬 Priority Notification Inbox</h1>
+
+    <div class="container">
+
+        <!-- Add Notification -->
+        <div class="card">
+
+            <h2>Add Notification</h2>
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Notification Title">
+
+            <br><br>
+
+            <select id="category">
+                <option value="placement">Placement</option>
+                <option value="result">Result</option>
+                <option value="event">Event</option>
+            </select>
+
+            <br><br>
+
+            <button onclick="addNotification()">
+                Add Notification
+            </button>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="card">
+
+            <h2>Statistics</h2>
+
+            <p>Total Notifications :
+                <span id="total">0</span>
+            </p>
+
+            <p>Unread :
+                <span id="unread">0</span>
+            </p>
+
+            <p>Priority Inbox :
+                <span id="priorityCount">0</span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h2>⭐ Priority Inbox (Top 10)</h2>
+
+            <div id="priorityList"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>📜 All Notifications</h2>
+
+            <div id="allNotifications"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
